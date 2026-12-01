@@ -1,7 +1,7 @@
 package com.miqdar.pos.model;
 
 public class ItemPesanan {
-    private Produk produk;
+    private final Produk produk;
     private int qty;
 
     public ItemPesanan(Produk produk, int qty){

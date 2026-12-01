@@ -9,11 +9,11 @@ import java.awt.*;
 import java.awt.print.PrinterException;
 
 public class PanelKeranjang extends JPanel {
-    private Pesanan pesanan;
-    private DefaultTableModel model;
-    private JLabel labelTotal = new JLabel("Total: Rp0,00");
-    private JLabel labelPoints = new JLabel("Points: 0");
-    private JTextArea areaStruk = new JTextArea(12, 30);
+    private final Pesanan pesanan;
+    private final DefaultTableModel model;
+    private final JLabel labelTotal = new JLabel("Total: Rp0,00");
+    private final JLabel labelPoints = new JLabel("Points: 0");
+    private final JTextArea areaStruk = new JTextArea(12, 30);
 
     public PanelKeranjang(Pesanan pesanan) {
         this.pesanan = pesanan;

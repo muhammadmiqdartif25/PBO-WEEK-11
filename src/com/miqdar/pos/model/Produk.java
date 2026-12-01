@@ -1,9 +1,9 @@
 package com.miqdar.pos.model;
 
 public class Produk {
-    private String id;
-    private String nama;
-    private int harga;
+    private final String id;
+    private final String nama;
+    private final int harga;
 
     public Produk(String id, String nama, int harga) {
         this.id = id;

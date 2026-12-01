@@ -9,12 +9,12 @@ import java.awt.*;
 import java.util.List;
 
 public class PanelProduk extends JPanel {
-    private List<Produk> daftar;
-    private Pesanan pesanan;
-    private PanelKeranjang panelKeranjang;
-    private JTable tabel;
-    private JLabel labelDipilih = new JLabel("Dipilih: -");
-    private JSpinner spinnerQty = new JSpinner(new SpinnerNumberModel(1, 1, 999, 1));
+    private final List<Produk> daftar;
+    private final Pesanan pesanan;
+    private final PanelKeranjang panelKeranjang;
+    private final JTable tabel;
+    private final JLabel labelDipilih = new JLabel("Dipilih: -");
+    private final JSpinner spinnerQty = new JSpinner(new SpinnerNumberModel(1, 1, 999, 1));
 
     public PanelProduk(List<Produk> daftar, Pesanan pesanan, PanelKeranjang panelKeranjang) {
         this.daftar = daftar;

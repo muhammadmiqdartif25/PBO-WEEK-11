@@ -4,7 +4,7 @@ import java.text.*;
 import java.util.*;
 
 public class Pesanan {
-    private Map<String, ItemPesanan> item = new LinkedHashMap<>();
+    private final Map<String, ItemPesanan> item = new LinkedHashMap<>();
 
     public void tambahPesanan(Produk produk, int qty){
         ItemPesanan existing = item.get(produk.getId());
